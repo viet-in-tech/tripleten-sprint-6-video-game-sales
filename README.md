@@ -1,5 +1,7 @@
 # Video Game Sales Analysis — Sprint 6
 
+![Demo](https://viet-in-tech.github.io/video-game-sales-demo.gif)
+
 **TripleTen Data Science Bootcamp · Sprint 6 — Exploratory Data Analysis**
 **Completed:** July 20, 2025
 
